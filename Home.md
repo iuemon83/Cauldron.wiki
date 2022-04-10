@@ -66,6 +66,8 @@ cpu戦。
 
 ## インストール
 
+1. [.NET6](https://dotnet.microsoft.com/ja-jp/download/dotnet/6.0)をインストールする。
+
 ## サーバーを起動する
 
 # 自分でカードを作成する
