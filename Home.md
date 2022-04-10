@@ -11,8 +11,9 @@
 ### カードの画像
 解凍したフォルダの`Cauldron_Data\CardImages` にファイル名をカード名にした画像ファイルを入れる。
 
+例：
 ```
-例：「ゴブリン」カードの画像には、Cauldron_Data\CardImages\ゴブリン.png が使用される。
+「ゴブリン」カードの画像には、Cauldron_Data\CardImages\ゴブリン.png が使用される。
 ```
 
 ## ゲームの始め方
@@ -23,8 +24,9 @@
 
 1. タイトル画面の`Server host` 入力欄に、接続するサーバーのホスト名とポート番号を入力する。
 
+例：
 ```
-例：cauldron.iuemon.xyz:5000
+cauldron.iuemon.xyz:5000
 ```
 
 2. `Player name` 入力欄にプレイヤー名を入力して、「Start」ボタンをクリックする。
